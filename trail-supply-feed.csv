@@ -1,0 +1,3 @@
+id,title,description,availability,condition,price,link,image_link,brand
+camp-mug,Camp mug,An enamel-style mug for slow mornings outside.,in stock,new,18.00 USD,https://tackof.github.io/trail-supply-demo/camp-mug.html,https://tackof.github.io/trail-supply-demo/camp-mug-feed.jpg,Trail Supply
+trail-tote,Trail tote,A canvas-style carryall for a morning at the market or a day at the park.,in stock,new,24.00 USD,https://tackof.github.io/trail-supply-demo/trail-tote.html,https://tackof.github.io/trail-supply-demo/trail-tote-feed.jpg,Trail Supply
