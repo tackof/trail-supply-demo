@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purchase complete · Trail Supply Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="store.js" defer></script>
+</head>
+<body data-page="complete">
+  <div class="demo-banner">Demo store · No real orders or payments</div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Trail Supply<span> / Demo</span></a>
+    <nav aria-label="Store"><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></nav>
+  </header>
+  <main class="wrap narrow">
+    <noscript><p>Enable JavaScript to view your demo receipt.</p></noscript>
+    <section id="receipt" hidden>
+      <p class="eyebrow">Demo receipt</p>
+      <h1>Purchase complete</h1>
+      <p>Your order was simulated. No payment was processed and nothing will ship.</p>
+      <div class="panel">
+        <h2>Items in your demo order</h2>
+        <ul id="receipt-items" class="items"></ul>
+        <p class="total"><strong>Demo total</strong><strong id="receipt-total"></strong></p>
+      </div>
+    </section>
+    <section id="receipt-empty" hidden>
+      <h1>No demo order yet</h1>
+      <p>Place a demo order to see your receipt here.</p>
+    </section>
+    <a class="button back" href="index.html">Back to the shop</a>
+  </main>
+</body>
+</html>

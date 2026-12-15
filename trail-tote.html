@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trail tote · Trail Supply Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="store.js" defer></script>
+</head>
+<body data-page="product" data-product-id="trail-tote">
+  <div class="demo-banner">Demo store · No real orders or payments</div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Trail Supply<span> / Demo</span></a>
+    <nav aria-label="Store"><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></nav>
+  </header>
+  <main class="wrap product-detail" aria-labelledby="product-name">
+    <a class="back" href="index.html">← Back to the shop</a>
+    <div class="detail-layout">
+      <section class="detail-copy">
+        <p class="eyebrow">The day-trip collection</p>
+        <h1 id="product-name">Trail tote</h1>
+        <p class="detail-price" id="detail-price" hidden></p>
+        <p>A natural canvas carryall for groceries, books, or a picnic lunch. Forest-green shoulder straps, a wide opening, and a small pine-tree print keep the design simple.</p>
+        <dl class="specs">
+          <div><dt>Material</dt><dd>Cotton canvas</dd></div>
+          <div><dt>Size</dt><dd>15 × 14 × 4 in (width × height × depth)</dd></div>
+          <div><dt>Care</dt><dd>Spot-clean with cold water and air-dry.</dd></div>
+        </dl>
+        <div class="detail-actions">
+          <button type="button" id="detail-add" hidden>Add to cart</button>
+          <a href="cart.html">View cart</a>
+        </div>
+        <p class="status" data-status role="status"></p>
+        <noscript><p>Enable JavaScript to add this product to your demo cart.</p></noscript>
+      </section>
+      <section class="detail-gallery" aria-label="Trail tote illustrations">
+        <figure>
+          <img src="tote.svg" width="480" height="300" alt="Natural canvas tote with a green carry handle and a pine-tree print">
+          <figcaption>Front view</figcaption>
+        </figure>
+        <figure>
+          <img src="tote-detail.svg" width="480" height="300" alt="Close-up of the tote showing a forest-green strap, stitching, and the pine-tree print on canvas">
+          <figcaption>Close-up · Canvas, strap, and stitching</figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">Trail Supply is a fictional storefront.</footer>
+</body>
+</html>

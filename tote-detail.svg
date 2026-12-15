@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h6M1 0v6" stroke="#aa8757" stroke-opacity=".26" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#f0dfbf"/>
+  <circle cx="222" cy="148" r="119" fill="#e9cea0"/>
+  <g transform="rotate(-8 241 172)">
+    <path d="M151 92V40h29v52" fill="#315440"/>
+    <path d="M157 44v52m17-52v52" stroke="#86a187" stroke-width="2" stroke-dasharray="3 3"/>
+    <path d="M106 85h273l-13 145a16 16 0 0 1-16 14H135a16 16 0 0 1-16-14z" fill="#fbf0db" stroke="#88643d" stroke-width="4"/>
+    <path d="M108 87h269l-13 143a14 14 0 0 1-14 12H135a14 14 0 0 1-14-12z" fill="url(#weave)"/>
+    <path d="M110 105h265m-263 8h262" stroke="#a48154" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="150" y="85" width="32" height="48" rx="2" fill="#315440"/>
+    <path d="M155 91h22v35h-22zM155 91l22 35m0-35-22 35" fill="none" stroke="#b6c7a8" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="256" cy="172" r="51" fill="#dee7ce"/>
+    <path d="m256 134-26 31h14l-22 28h28v15h12v-15h28l-22-28h14z" fill="#446c53"/>
+  </g>
+</svg>

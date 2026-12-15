@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trail Supply Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="store.js" defer></script>
+</head>
+<body data-page="shop">
+  <div class="demo-banner">Demo store · No real orders or payments</div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Trail Supply<span> / Demo</span></a>
+    <nav aria-label="Store"><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">The day-trip collection</p>
+      <h1>Pack light.<br>Get outside.</h1>
+      <p>Two small essentials for a good day out. Try adding one to your cart and placing a demo order.</p>
+    </section>
+    <section aria-labelledby="products-heading">
+      <h2 id="products-heading">Shop the collection</h2>
+      <noscript><p>Enable JavaScript to shop this demo store.</p></noscript>
+      <div id="products" class="products"></div>
+      <p class="status" data-status role="status"></p>
+    </section>
+  </main>
+  <footer class="wrap">Trail Supply is a fictional storefront.</footer>
+</body>
+</html>

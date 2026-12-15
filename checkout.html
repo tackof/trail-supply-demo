@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout · Trail Supply Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="store.js" defer></script>
+</head>
+<body data-page="checkout">
+  <div class="demo-banner">Demo store · No real orders or payments</div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Trail Supply<span> / Demo</span></a>
+    <nav aria-label="Store"><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></nav>
+  </header>
+  <main class="wrap narrow">
+    <p class="eyebrow">Step 2 of 2</p>
+    <h1>Checkout</h1>
+    <p>This is a simulation. There’s nothing to pay, and we don’t ask for contact, shipping, or payment details.</p>
+    <noscript><p>Enable JavaScript to simulate an order.</p></noscript>
+    <p id="checkout-empty" hidden>Your cart is empty. <a href="index.html">Browse products</a>.</p>
+    <section class="panel" id="checkout-summary" aria-labelledby="summary-heading" hidden>
+      <h2 id="summary-heading">Order summary</h2>
+      <ul id="checkout-items" class="items"></ul>
+      <p class="total"><strong>Demo total</strong><strong id="checkout-total"></strong></p>
+      <form id="checkout-form"><button type="submit" disabled>Place demo order</button></form>
+    </section>
+    <p class="status" data-status role="status"></p>
+    <a class="back" href="cart.html">← Back to cart</a>
+  </main>
+</body>
+</html>

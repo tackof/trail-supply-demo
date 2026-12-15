@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart · Trail Supply Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="store.js" defer></script>
+</head>
+<body data-page="cart">
+  <div class="demo-banner">Demo store · No real orders or payments</div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Trail Supply<span> / Demo</span></a>
+    <nav aria-label="Store"><a href="cart.html" aria-current="page">Cart <span class="badge" data-cart-count>0</span></a></nav>
+  </header>
+  <main class="wrap narrow">
+    <p class="eyebrow">Step 1 of 2</p>
+    <h1>Your cart</h1>
+    <noscript><p>Enable JavaScript to view and edit your cart.</p></noscript>
+    <section class="panel" id="cart-panel" aria-label="Cart items" tabindex="-1" hidden>
+      <p id="cart-empty" hidden>Your cart is empty.</p>
+      <div id="cart-filled" hidden>
+        <ul id="cart-items" class="items"></ul>
+        <p class="total"><strong>Subtotal</strong><strong id="cart-total"></strong></p>
+        <a class="button" href="checkout.html">Go to checkout</a>
+      </div>
+    </section>
+    <p class="status" data-status role="status"></p>
+    <a class="back" href="index.html">← Continue shopping</a>
+  </main>
+</body>
+</html>
